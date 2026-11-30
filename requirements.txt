@@ -1,0 +1,14 @@
+# Direct dependencies pinned; TensorFlow installs compatible Keras.
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.6.1
+nltk==3.9.2
+datasets==3.6.0
+tokenizers==0.21.2
+gensim==4.4.0
+tensorflow-cpu==2.21.0
+matplotlib==3.10.3
+seaborn==0.13.2
+jupyterlab==4.4.3
+streamlit==1.45.1

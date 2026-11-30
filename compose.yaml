@@ -1,0 +1,23 @@
+x-common: &common
+  build: .
+  image: ag-news-nlp:dev
+  volumes:
+    - .:/workspace
+    - nlp-cache:/cache
+  init: true
+
+services:
+  notebook:
+    <<: *common
+    command: ["jupyter", "lab", "--ip=0.0.0.0", "--port=8888", "--no-browser", "--ServerApp.root_dir=/workspace"]
+    ports:
+      - "127.0.0.1:8888:8888"
+
+  app:
+    <<: *common
+    profiles: ["app"]
+    ports:
+      - "127.0.0.1:8501:8501"
+
+volumes:
+  nlp-cache:
