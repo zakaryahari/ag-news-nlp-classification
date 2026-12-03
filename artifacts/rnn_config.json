@@ -1,0 +1,21 @@
+{
+    "max_len": 100,
+    "vocab_size": 20000,
+    "max_vocab_size": 20000,
+    "embedding_dim": 100,
+    "rnn_units": 64,
+    "batch_size": 128,
+    "epochs": 5,
+    "seed": 42,
+    "padding": "post",
+    "truncating": "post",
+    "text_column": "clean_text",
+    "target_column": "target",
+    "classes": [
+        "World",
+        "Sports",
+        "Business",
+        "Sci/Tech"
+    ],
+    "training_seconds": 356.33478809997905
+}
